@@ -1,3 +1,5 @@
+* まずyoutubeで上がっているもので実現できないか試す
+
 Input: midi file
  
 Output: keyboard on web browser (moved by javascript)
